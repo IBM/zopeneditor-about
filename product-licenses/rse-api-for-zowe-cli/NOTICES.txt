@@ -1,6 +1,6 @@
 NOTICES AND INFORMATION
 
-IBM RSE API Plug-in for Zowe CLI v6.9
+IBM RSE API Plug-in for Zowe CLI v6.10
 
 The IBM license agreement and any applicable information on the web
 download page for IBM products refers Licensee to this file for details
@@ -27,7 +27,7 @@ limitation URLs or references to any third party websites.
 NOTICES AND INFORMATION
 
 =====================================================================
-START of Notices for IBM RSE API Plug-in for Zowe CLI v6.9
+START of Notices for IBM RSE API Plug-in for Zowe CLI v6.10
 =====================================================================
 
 The IBM license agreement and any applicable information on the web download page
@@ -332,6 +332,7 @@ tar.tgz
 yallist.tgz
 minimatch.tgz
 minipass.tgz
+nonrecursive-glob-match
 
 
 # Blue Oak Model License
@@ -483,6 +484,7 @@ bcrypt-pbkdf.tgz, Copyright © Joyent, Inc. and other Node contributors, 2014
 buffer-equal-constant-time.tgz, Copyright © Fedor Indutny, 2013
 db, Copyright © Eclipse Foundation contributors, 2018–2024
 diff.tgz, Copyright © Kevin Decker and contributors, 2011–2024
+deepmerge-ts, Copyright (c) 2021, Rebecca Stevens
 fast-uri.tgz, Copyright © Tomasz Ruciński and contributors, 2021–2024
 fast-uri.tgz, Copyright © Tomasz Ruciński and contributors, 2021–2024
 highlight.js.tgz, Copyright © Ivan Sagalaev and contributors, 2006–2024
@@ -1042,6 +1044,7 @@ eventsource.tgz, Copyright © Yaffle and contributors, 2012–2024
 eventsource-parser.tgz, Copyright © Remy Sharp and contributors, 2020–2024
 express.tgz, Copyright © TJ Holowaychuk and contributors, 2010–2024
 express-rate-limit.tgz, Copyright © Evan Hahn and contributors, 2014–2024
+express	Copyright © TJ Holowaychuk
 extend.tgz, Copyright © Stefan Thomas, 2011–2018
 fast-deep-equal.tgz, Copyright © Epoberezkin and contributors, 2017–2022
 fast-fifo.tgz, Copyright © Matteo Collina, 2020–2022
@@ -1049,6 +1052,7 @@ fast-glob.tgz, Copyright © Denis Malinochkin and contributors, 2017–2024
 fast-json-stable-stringify.tgz, Copyright © Epoberezkin, 2016–2020
 fast-png.tgz, Copyright © Ruben Vermeersch and contributors, 2021–2024
 fastest-levenshtein.tgz, Copyright © Ka-Wei Li, 2016–2019
+fdir, Copyright © Abdullah Atta, 2023
 fecha.tgz, Copyright © Samverschueren, 2013–2020
 fflate.tgz, Copyright © 101arrowz, 2020–2024
 file-saver.tgz, Copyright © Eli Grey, 2014–2021
@@ -1260,7 +1264,8 @@ picomatch.tgz, Copyright © Jon Schlinkert, 2017–2022
 pkce-challenge.tgz, Copyright © Filip Skokan, 2020–2024
 pkg-dir.tgz, Copyright © Sindre Sorhus, 2017–2019
 plugin-syntax-jsx.tgz, Copyright © Babel contributors, 2014–2024
-popmotion.tgz, Copyright © Matt Perry, 2018–2021
+popmotion.tgz, Copyright © © Matt Perry, 2018–2021
+postcss, Copyright © 2013 Andrey Sitnik
 postcss-value-parser.tgz, Copyright © TrySound contributors, 2014–2021
 pretty-format.tgz, Copyright © Meta Platforms, Inc., 2017–2024
 prettyjson.tgz, Copyright © Thomas Park, 2013–2016
@@ -1378,6 +1383,7 @@ terser-webpack-plugin.tgz, Copyright © Webpack contributors, 2018–2024
 text-codec.tgz, Copyright (c) 2014 Yaffle
 text-hex.tgz, Copyright © Michael Ficarra, 2015–2016
 text-segmentation.tgz, Copyright © Simon Lydell, 2022–2023
+tinyglobby, Copyright (c) 2024 Madeline Gurriarán
 tmp.tgz, Copyright © Ben Noordhuis, 2011–2023
 to-regex-range.tgz, Copyright © Jon Schlinkert, 2015–2020
 toggle-selection.tgz, Copyright © Jed Watson, 2015–2018
@@ -1420,6 +1426,7 @@ vscode-jsonrpc.tgz, Copyright © Microsoft Corporation, 2016–2024
 vscode-languageclient.tgz, Copyright © Microsoft Corporation, 2016–2024
 vscode-languageserver-protocol.tgz, Copyright © Microsoft Corporation, 2016–2023
 vscode-languageserver-types.tgz, Copyright © Microsoft Corporation, 2016–2023
+vscode-languageserver-textdocument, Copyright (c) Microsoft Corporation
 watcher, Copyright © Fabio Spampinato, 2017–2024
 watcher-android-arm64.tgz, Copyright © Parcel contributors, 2017–2024
 watcher-darwin-arm64.tgz, Copyright © Parcel contributors, 2017–2024
@@ -1794,17 +1801,17 @@ END OF Unlicense LICENSE NOTICES AND INFORMATION
 =====================================================================
 
 =====================================================================
-END of Notices for IBM RSE API Plug-in for Zowe CLI v6.9
+END of Notices for IBM RSE API Plug-in for Zowe CLI v6.10
 =====================================================================
 
 
-L/N: L-EUQF-YDH977
-D/N: L-EUQF-YDH977
-P/N: L-EUQF-YDH977
+L/N: L-SADX-YZ46FE
+D/N: L-SADX-YZ46FE
+P/N: L-SADX-YZ46FE
 
 TERMS AND CONDITIONS FOR SEPARATELY LICENSED CODE
 
-IBM RSE API Plug-in for Zowe CLI v6.9
+IBM RSE API Plug-in for Zowe CLI v6.10
 
 The IBM license agreement and any applicable information on the web
 download page for IBM products refers Licensee to this file for details
@@ -1952,6 +1959,6 @@ END OF OFL-1.0 CODE NOTICES AND INFORMATION
 END OF NOTICES FOR IBM RSE API for Zowe CLI 6.x non-IBM License
 ==================================================================
 
-L/N: L-EUQF-YDH977
-D/N: L-EUQF-YDH977
-P/N: L-EUQF-YDH977
+L/N: L-SADX-YZ46FE
+D/N: L-SADX-YZ46FE
+P/N: L-SADX-YZ46FE
